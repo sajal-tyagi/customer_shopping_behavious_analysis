@@ -1,75 +1,80 @@
-# 👨🏻‍💻 Customer Behavior Data Analytics Project
+# 🛍️ Customer Shopping Behavior Analysis
 
-This project is an end-to-end data analytics project focused on understanding customer purchasing behavior and converting raw data into meaningful business insights.
-
-The project covers the complete analytics workflow, including data preparation, exploratory data analysis, SQL-based analysis, interactive dashboard development, and business recommendations.
+This repository presents an end-to-end analytics project to study customer shopping behavior and convert raw transaction data into actionable business insights using Python, SQL, and Power BI.
 
 ---
 
 ## 📌 Project Overview
 
-The objective of this project is to analyze customer shopping behavior and identify meaningful patterns related to customer segments, purchasing habits, loyalty, product preferences, and purchase drivers.
-
-The project demonstrates how raw customer transaction data can be transformed into actionable business intelligence through Python, SQL, and Power BI.
-
-The workflow includes:
-
- Data Preparation and Exploratory Data Analysis using Python
- Data Analysis using SQL
- Interactive Dashboard Development using Power BI
- Business Insight Generation
- Reporting and Presentation of Findings
+The project focuses on identifying customer trends, category performance, purchase preferences, and loyalty signals.  
+It combines exploratory analysis, SQL-based business queries, and an interactive Power BI dashboard for decision-making support.
 
 ---
 
-## 🎯 Project Objectives
+## 🎯 Objectives
 
-The main objectives of this project are to:
-
-- Understand customer purchasing behavior
-- Identify important customer segments
-- Analyze purchasing patterns and trends
-- Understand factors influencing customer purchases
-- Identify customer loyalty patterns
-- Analyze product and category performance
-- Create meaningful business KPIs
-- Build an interactive dashboard for stakeholders
-- Translate analytical findings into actionable recommendations
+- Understand customer purchasing behavior across segments
+- Identify key patterns in product category sales and revenue
+- Evaluate customer ratings and subscription impact
+- Build an interactive dashboard for business stakeholders
+- Generate practical recommendations from data insights
 
 ---
 
-## 🛠️ Tools & Technologies
+## 🧰 Tools & Technologies
 
-- **Python**
-- **Pandas**
-- **Jupyter Notebook**
-- **SQL**
-- **MySQL / PostgreSQL / MS SQL Server**
-- **Power BI**
-- **Data Visualization**
-- **Exploratory Data Analysis**
+- Python
+- Pandas
+- Jupyter Notebook
+- SQL
+- Power BI
+
+---
+
+## 📂 Repository Contents
+
+- `/Customer_Shopping_Behavior_Analysis.ipynb` – Data cleaning and exploratory analysis
+- `/customer_behavior_sql_queries.sql` – SQL analysis queries
+- `/customer_behavior_dashboard.pbix` – Power BI dashboard file
+- `/customer_shopping_behavior.csv` – Source dataset
+- `/Customer Shopping Behavior Analysis.pdf` and `/Customer-Shopping-Behavior-Analysis.pptx` – Project documentation
 
 ---
 
 ## 🔄 Project Workflow
 
-The project follows a complete end-to-end analytics workflow:
-
 ```text
-Raw Customer Data
-        ↓
-Data Exploration
-        ↓
+Raw Data
+   ↓
 Data Cleaning & Transformation
-        ↓
-Exploratory Data Analysis
-        ↓
-SQL Database
-        ↓
-Business Analysis using SQL
-        ↓
-Power BI Dashboard
-        ↓
+   ↓
+Exploratory Data Analysis (Python)
+   ↓
+Business Querying (SQL)
+   ↓
+Dashboarding (Power BI)
+   ↓
 Insights & Recommendations
-        ↓
-Business Reporting
+```
+
+---
+
+## 📊 Power BI Dashboard
+
+### Dashboard Screenshot
+
+![Customer Behavior Dashboard](https://github.com/user-attachments/assets/199ce1a0-beb2-44b3-a7d5-f6dcc5c444c9)
+
+### Dashboard Highlights
+
+- KPI cards for total customers, average purchase amount, and average review rating
+- Revenue and sales breakdown by product category
+- Revenue and sales trends by age group
+- Interactive filters for subscription status, gender, category, and shipping type
+
+---
+
+## ✅ Conclusion
+
+This project demonstrates how structured analytics can uncover valuable customer behavior patterns and category-level performance insights.  
+By combining Python, SQL, and Power BI, the analysis provides a clear, interactive foundation for data-driven retail decisions.
